@@ -2,9 +2,11 @@
 
 An interactive web application that predicts the probability a borrower will default on a loan, comparing a logistic regression baseline against a feedforward neural network. Built with Python, Scikit-learn, PyTorch, and Streamlit.
 
+**[Live app](https://credit-risk-dashboard.streamlit.app)**
+
 ## Overview
 
-This project uses the "Give Me Some Credit" Kaggle dataset (150,000 borrowers) to predict serious delinquency within two years. It compares two modeling approaches head to head: a simple, explainable logistic regression and a small feedforward neural network, both trained on the same cleaned, SMOTE-balanced data for a fair comparison.
+This project uses the ["Give Me Some Credit"](https://www.kaggle.com/c/GiveMeSomeCredit) Kaggle dataset (150,000 borrowers) to predict serious delinquency within two years. It compares two modeling approaches head to head: a simple, explainable logistic regression and a small feedforward neural network, both trained on the same cleaned, SMOTE-balanced data for a fair comparison.
 
 ## Features
 
@@ -53,12 +55,14 @@ Logistic regression's coefficients revealed a counterintuitive result: `NumberOf
 
 ## How to Run Locally
 
+```bash
 git clone https://github.com/RyOnFire/credit-risk.git
 cd credit-risk
 pip install -r requirements.txt
 streamlit run app.py
+```
 
-You will need to download `cs-training.csv` from the Kaggle "Give Me Some Credit" competition separately and place it in the project folder.
+The app runs with the saved models, but it needs a borrower CSV to score. Download `cs-training.csv` from the [Kaggle competition](https://www.kaggle.com/c/GiveMeSomeCredit/data) and upload it in the sidebar. To retrain the models, place the file in the project folder and run `python model.py`.
 
 ## Future Improvements
 
